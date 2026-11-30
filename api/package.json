@@ -1,0 +1,6 @@
+{
+  "name": "frigurl-token-server",
+  "dependencies": {
+    "livekit-server-sdk": "^2.0.0"
+  }
+}
